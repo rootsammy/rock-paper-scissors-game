@@ -1,1 +1,26 @@
 @import "tailwindcss";
+
+@font-face {
+    font-family: "Barlow Bold";
+    src: url("./assets/font/BarlowSemiCondensed-Bold.ttf");
+}
+
+@font-face {
+    font-family: "Barlow Regular";
+    src: url("./assets/font/BarlowSemiCondensed-Regular.ttf");
+}
+
+@theme {
+    --background-image-primary: linear-gradient(hsl(214, 47%, 23%), hsl(237, 48%, 15%));
+    --color-blue-700: hsl(229, 64%, 46%);
+    --color-gray-600: hsl(246, 11%, 37%);
+    --color-navy-900: hsl(229, 25%, 31%);
+    --color-blue-500: hsl(230, 89%, 62%);
+    --color-red-600: hsl(349, 71%, 52%);
+    --color-red-800: hsl(347, 75%, 35%);
+    --color-gold-500: hsl(39, 89%, 49%);
+    --color-gold-600: hsl(28, 76%, 44%);
+    --color-purple-700: hsl(261, 51%, 44%);
+    --font-regular: "Barlow Regular", sans-serif;
+    --font-bold: "Barlow Bold", sans-serif;
+}
